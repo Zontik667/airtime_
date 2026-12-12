@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AIRTIME ANALYZER
 
 Измерение времени полёта и расчётной высоты вертикального прыжка по видео или с камеры.
@@ -124,3 +125,6 @@ backend/   main.py (API)          airtime_detection.py (алгоритм)
            training_recommendations.py   scripts/, tests/
 frontend/  src/{pages,components,services,styles}
 ```
+=======
+# airtime_
+>>>>>>> a83a8d5e89bfcab44e80e83cd0d2f11a4524c8ef
