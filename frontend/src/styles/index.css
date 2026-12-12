@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #08090b;
+  --color-panel: #111317;
+  --color-raised: #191c22;
+  --color-line: #252932;
+  --color-mute: #8d94a3;
+  --color-volt: #29a8ff;
+  --color-good: #3ddc97;
+  --color-warn: #ffb547;
+  --color-bad: #ff6470;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display: "Barlow Condensed", "Inter Variable", sans-serif;
+}
+
+html { color-scheme: dark; }
+body { background: var(--color-ink); color: #f4f6fa; font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+button, a, select, input, textarea { outline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--color-volt); }
+
+@layer components {
+  .card { @apply rounded-2xl border border-line bg-panel p-5; }
+  .label { @apply text-[11px] font-semibold uppercase tracking-[0.16em] text-mute; }
+  .num { @apply font-display font-semibold tabular-nums leading-none; }
+  .btn { @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-full border border-line bg-raised px-5 py-2.5 text-sm font-semibold transition hover:border-mute disabled:cursor-not-allowed disabled:opacity-40; }
+  .btn-primary { @apply border-volt bg-volt text-ink hover:border-white hover:bg-white; }
+  .btn-danger { @apply text-bad hover:border-bad; }
+  .btn-sm { @apply px-3 py-1.5 text-xs; }
+  .field { @apply w-full rounded-xl border border-line bg-raised px-3 py-2.5 text-sm; }
+  .h1 { @apply font-display text-4xl font-bold uppercase tracking-wide sm:text-5xl; }
+}
+
+.rise { animation: rise .45s ease-out both; }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none; } }

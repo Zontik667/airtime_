@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+sqlalchemy>=2.0
+numpy>=1.26
+mediapipe==0.10.32  # tested version; newer ones may send usage data to Google
+opencv-contrib-python>=4.9
+imageio-ffmpeg>=0.4.9
+# tests
+pytest>=8
+httpx>=0.27
